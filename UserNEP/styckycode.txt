@@ -1,0 +1,66 @@
+<!--<h1 class="text text-box1">Welcome to Our Page</h1>
+<a href="" ><button class="btn1">Shop Now...</button></a>
+
+<script>
+	var navbar = document.getElementById("navbar");
+	var menu = document.getElementById("menu");
+	
+	window.onscroll = function()
+	{
+		if(window.pageYOffset >= menu.offsetTop)
+		{
+			navbar.classList.add("sticky");
+		}
+		else
+		{
+			navbar.classList.remove("sticky");
+		}
+	}
+</script>-->
+
+
+
+
+
+
+
+
+/*Navbar sticky code started here
+
+nav.sticky
+{
+	position:fixed;
+	top:0;
+	left:0;
+	padding:5px 35px;
+	background:orange;
+	display:flex;
+	justify-content:space-between;
+	transition:padding 2s;
+}
+
+nav.sticky ul
+{
+	width:auto;
+	margin-left:70px;
+	
+}
+nav.sticky ul li
+{
+	
+	padding:5px 5px;
+}
+nav.sticky ul li:hover
+{
+	border-bottom:5px solid blue;
+	cursor:pointer;
+	
+}
+
+nav.sticky ul li:hover .sub-menu1
+{
+	display:block;
+	position:absolute;
+	margin-top:15px;
+	margin-left:-15px;
+}*/

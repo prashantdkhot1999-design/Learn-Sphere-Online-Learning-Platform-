@@ -1,0 +1,274 @@
+*
+{
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+body{
+	background-color:lightsteelblue;
+}
+/*Header Code*/
+.header
+{
+	width:100%;
+	height:100vh;
+}
+.topHeader{
+	padding-bottom:10px;
+	border-bottom:1px solid yellow;
+	box-shadow:2px 4px 8px 0px rgba(255,255,0,.5);
+	width:100%;
+	background-color:dimgrey;
+	color:white;
+	margin-bottom:50px;
+}
+.topHeader span{
+	font-family:Comic sans MS
+}
+
+
+/*star Inner-video css code*/
+.main-video-form{
+	position:relative;
+	margin-top:30px;
+	margin-left:160px;
+	display:flex;
+	border-bottom:2px solid black;
+	width:80%;
+	padding-bottom:95px;
+}
+.main-video-form .video-form{
+	width:35%;
+	height:100px;
+	margin-left:100px;
+}
+.main-video-form .video-title h3{
+	position:absolute;
+	left:9%;
+	border-bottom:1px solid;
+	width:34%;
+	float:left;
+	margin-top:27%;
+	
+}
+.main-video-form .link h3{
+	position:absolute;
+	left:9%;
+	border-bottom:1px solid;
+	width:34%;
+	float:left;
+	margin-top:30%;
+}
+.main-video-form .steps-form{
+	margin-left:40px;
+	margin-top:20px;
+	overflow-y:scroll;
+	background-color:white;
+	border:2px solid black;
+	width:40%;
+	height:300px;
+	box-shadow:1px 2px 8px 4px rgba(0,0,70,.3);
+}
+/*end inner-video css code*/
+
+
+/*search video css code*/
+.filter
+{
+	margin-left:1200px;
+	padding:6px;
+	width:250px;
+	height:35px;
+	border-radius:6px;
+	font-size:17px;
+	transition:0.4s;
+}
+::placeholder
+{
+	color:gray;
+	font-size:17px;
+}
+.filter:hover{
+	transform:scale(1.1);
+}
+/*search video css code*/
+
+
+/*starts video css code*/
+.middleHeader2
+{
+	top:-10%;
+	transition:2s;
+	text-align:center;
+	margin:240px 350px;
+	position:absolute;
+}
+
+.second-bar2
+{
+	width:850px;
+	height:110px;
+	margin-top:25px;
+	margin-right:180px;
+	margin-bottom:50px;
+	border-radius:10px;
+	border:2px solid black;
+	float:left;
+	box-shadow:6px 8px 9px 0px rgba(0,0,0,.7);
+	transition:0.4s;
+}
+.column2{
+	color:brown;
+	font-size:40px;
+	padding-top:40px;
+}
+.column2:hover{
+	color:black;
+}
+.middleHeader2 .second-bar2 .column2 a{
+	text-decoration:none;
+	padding:0px 15px;
+	margin:0px 20px;
+	border:2px solid brown;
+	box-shadow:2px 4px 8px 0px rgba(190,0,0,.5);
+	background-color:lightgrey;
+	border-radius:10px;
+	color:red;
+	font-family:serif;
+}
+.middleHeader2 .second-bar2 .column2 a:hover{
+	background-color:white;
+	color:maroon;
+}
+/*end notes css code*/
+
+
+
+
+
+
+
+
+/*starts notification css code*/
+.middleHeader
+{
+	position:absolute;
+	top:20%;
+	transition:2s;
+	text-align:center;
+	margin:0px 0px 0px 295px;
+
+}
+
+.second-bar
+{
+	width:900px;
+	height:150px;
+	margin-top:15px;
+	margin-right:180px;
+	margin-bottom:30px;
+	border-radius:10px;
+	border:2px solid black;
+	float:left;
+	box-shadow:6px 8px 9px 0px rgba(0,0,0,.7);
+	transition:0.4s;
+	
+}
+.second-bar:hover{
+	background-color:lightgray;
+	transform:translate(0px,-15px);
+	color:black;
+}
+.column	{
+	color:brown;
+	font-size:40px;
+	padding-top:40px;
+}
+.column:hover{
+	color:black;
+}
+.middleHeader .second-bar .column p{
+	color:maroon;
+	font-family:callibri;
+}
+
+/*end notification css code*/
+
+
+
+
+
+
+
+
+/*star Notes css code*/
+
+
+.base-notes{
+	margin-top:-35%;
+	margin-left:180px;
+	width:75%;
+	height:60%;
+	background-color:white;
+	transition:0.3s;
+	overflow-y:scroll;
+	
+}
+.base-notes table{
+	width:100%;
+	background-color:white;
+}
+.base-notes:hover{
+	transform:scale(1.1);
+}
+.base-notes  table thead tr th{
+	padding:20px;
+	background-color:thistle;
+}
+
+.base-notes table tbody tr td{
+	padding:15px;
+}
+.base-notes table tbody tr a{
+	cursor:pointer;
+}
+.base-notes table tbody tr:nth-child(odd){
+	background-color:honeydew;
+}
+
+
+
+
+
+#myInput
+{
+	margin-left:1200px;
+	padding:6px;
+	position:absolute;
+	top:27%;
+	width:250px;
+	height:35px;
+	border-radius:6px;
+	font-size:17px;
+	transition:0.4s;
+}
+::placeholder
+{
+	color:gray;
+	font-size:17px;
+}
+#myInput:hover{
+	transform:scale(1.1);
+}
+
+/*end Notes css code*/
+
+
+
+
+
+
+
+
+
